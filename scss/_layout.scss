@@ -1,0 +1,81 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+  display: flex;
+ flex-direction: column;
+ min-height: 100vh;
+ margin: 0;
+ background-color: $color-primario;
+  
+}
+.header{
+    @include flex-center;
+    background-color: $color-secundario;
+    color: $color-beige;
+    padding: 15px;
+}
+
+.hero{
+    @include flex-center;
+    background-color: $color-terciario;
+    color: $color-primario;
+    font-size: 26px; 
+}
+
+
+.contenedor{
+    padding: 20px;
+    flex: 1;
+    h2{
+        color: black;
+    }
+   
+}
+.grid-planes{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    @include responsive(768px){
+        grid-template-columns: 1fr;
+    }
+}
+
+.grid-entrenadores{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+
+    @include responsive(768px){
+        grid-template-columns: 1fr;
+    }
+
+}
+.card{
+    background-color: $color-terciario;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+
+    h3{
+        color: $color-secundario;
+    }
+
+p{
+    color:$color-primario
+}
+    button{
+        @include boton;
+    }
+}
+
+.footer{
+ @include flex-center;
+    background-color: $color-secundario;
+    color: $color-beige;
+    padding: 15px;
+    border-radius: 15px;
+  
+}
